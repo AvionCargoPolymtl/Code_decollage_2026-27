@@ -173,3 +173,9 @@ def xflr5_data(alpha,donnees):
     cl=cl_low+((cl_high-cl_low)/(alpha_high-alpha_low))*(alpha-alpha_low)
     cd=cd_low+((cd_high-cd_low)/(alpha_high-alpha_low))*(alpha-alpha_low)
     return(cl,cd)
+
+
+
+def Cl_finder(masse, vitesse, surface, mVolumique):
+    Cl = (2 * masse * 9.81)/(mVolumique * vitesse**2 * surface)
+    return Cl
